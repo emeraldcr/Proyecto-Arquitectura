@@ -1,0 +1,9 @@
+{
+  "playerName": "player_local",
+  "playerTurn": "w",
+  "gameMode": "pvp_remote",
+  "syncMode": "shared_files",
+  "stockfishPath": "C:/stockfish/stockfish-windows-x86-64-avx2.exe",
+  "xorKey": "arChessKey",
+  "sessionToken": "TOKEN123"
+}

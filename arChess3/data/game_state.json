@@ -1,0 +1,12 @@
+{
+  "gameId": "abc123",
+  "version": 1,
+  "turn": "w",
+  "board": "rnbqkbnrpppppppp................................PPPPPPPPRNBQKBNR",
+  "lastMove": "",
+  "updatedAt": "2026-04-15T12:00:00Z",
+  "status": "ongoing",
+  "whiteTimeSec": 900,
+  "blackTimeSec": 900,
+  "sessionToken": "TOKEN123"
+}

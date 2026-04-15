@@ -1,0 +1,12 @@
+{
+  "gameId": "abc123",
+  "basedOnVersion": 1,
+  "bestMove": "g1f3",
+  "scoreCp": 24,
+  "depth": 3,
+  "pv": [
+    "g1f3",
+    "g8f6",
+    "d2d4"
+  ]
+}
